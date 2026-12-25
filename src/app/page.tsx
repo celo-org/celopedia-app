@@ -363,7 +363,7 @@ export default function Home() {
                 <h4 className="text-xs text-hero-text/60 mb-4">Community</h4>
                 <ul className="space-y-2">
                   <li>
-                    <a href="https://discord.com/invite/celo" target="_blank" rel="noopener noreferrer" className="rounded-full border border-hero-text/30 px-3 py-1 text-xs hover:border-hero-text transition-colors inline-block">Discord</a>
+                    <a href="https://chat.celo.org" target="_blank" rel="noopener noreferrer" className="rounded-full border border-hero-text/30 px-3 py-1 text-xs hover:border-hero-text transition-colors inline-block">Discord</a>
                   </li>
                   <li>
                     <a href="https://forum.celo.org" target="_blank" rel="noopener noreferrer" className="rounded-full border border-hero-text/30 px-3 py-1 text-xs hover:border-hero-text transition-colors inline-block">Forum</a>
@@ -377,7 +377,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-6 pt-8 border-t border-hero-text/10">
             {/* Social icons */}
             <div className="flex items-center gap-3">
-              <a href="https://discord.com/invite/celo" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-hero-text flex items-center justify-center hover:opacity-80 transition-opacity" aria-label="Discord">
+              <a href="https://chat.celo.org" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-hero-text flex items-center justify-center hover:opacity-80 transition-opacity" aria-label="Discord">
                 <svg width="18" height="14" viewBox="0 0 18 14" fill="none"><path d="M15.25 1.16A14.7 14.7 0 0011.53 0a.06.06 0 00-.06.03c-.16.29-.34.66-.47.96a13.6 13.6 0 00-4 0A9.5 9.5 0 006.52.03.06.06 0 006.46 0 14.64 14.64 0 002.75 1.16.05.05 0 00-.02.02C.4 4.73-.24 8.2.08 11.63a.06.06 0 00.02.05 14.8 14.8 0 004.46 2.25.06.06 0 00.07-.02c.34-.47.65-.97.91-1.49a.06.06 0 00-.03-.09 9.76 9.76 0 01-1.39-.66.06.06 0 01-.01-.1c.09-.07.19-.14.28-.22a.06.06 0 01.06-.01c2.93 1.34 6.1 1.34 9 0a.06.06 0 01.06.01c.09.07.19.15.28.22a.06.06 0 01-.01.1c-.44.26-.91.48-1.39.66a.06.06 0 00-.03.09c.27.52.57 1.02.91 1.49a.06.06 0 00.07.02 14.74 14.74 0 004.47-2.25.06.06 0 00.02-.05c.38-3.98-.64-7.43-2.7-10.49a.05.05 0 00-.02-.02zM6.01 9.54c-.91 0-1.66-.84-1.66-1.87s.73-1.87 1.66-1.87c.94 0 1.68.85 1.66 1.87 0 1.03-.73 1.87-1.66 1.87zm6.14 0c-.91 0-1.66-.84-1.66-1.87s.73-1.87 1.66-1.87c.94 0 1.68.85 1.66 1.87 0 1.03-.73 1.87-1.66 1.87z" fill="#FCFF52"/></svg>
               </a>
               <a href="https://x.com/CeloOrg" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-hero-text flex items-center justify-center hover:opacity-80 transition-opacity" aria-label="X">
